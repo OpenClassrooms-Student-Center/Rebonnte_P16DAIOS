@@ -7,31 +7,57 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2301D6772D4A3A570032B5DF /* MedicineServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2301D6762D4A3A570032B5DF /* MedicineServiceProtocol.swift */; };
+		2301D6792D4A3DE60032B5DF /* FirestoreServiceProtocol {.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2301D6782D4A3DE60032B5DF /* FirestoreServiceProtocol {.swift */; };
+		2301D67B2D4A444C0032B5DF /* MedicineRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2301D67A2D4A444B0032B5DF /* MedicineRepositoryTests.swift */; };
+		2301D67D2D4A44850032B5DF /* MockMedicineService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2301D67C2D4A44850032B5DF /* MockMedicineService.swift */; };
+		23026F2E2D4CD5DD00F017B0 /* MedicineProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23026F2D2D4CD5DD00F017B0 /* MedicineProtocol.swift */; };
+		23026F302D4CDE7100F017B0 /* MedicineService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23026F2F2D4CDE7100F017B0 /* MedicineService.swift */; };
+		230B004D2D38201F0037E537 /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230B004C2D38201F0037E537 /* Profile.swift */; };
+		230CD2032D4BBBCA009C3F05 /* ExtensionFirestore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230CD2022D4BBBCA009C3F05 /* ExtensionFirestore.swift */; };
+		230CD2052D4BC144009C3F05 /* FirestoreQueryDocumentAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230CD2042D4BC144009C3F05 /* FirestoreQueryDocumentAdapter.swift */; };
+		230CD2072D4BE4DA009C3F05 /* FirestoreQuerySnapshotAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230CD2062D4BE4DA009C3F05 /* FirestoreQuerySnapshotAdapter.swift */; };
+		230CD2092D4C0E06009C3F05 /* FirestoreQueryAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230CD2082D4C0E06009C3F05 /* FirestoreQueryAdapter.swift */; };
+		237E0A702D2FFE4500EEC056 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		237E0A742D2FFE4500EEC056 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		237E0A762D2FFE4500EEC056 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		237E0A782D2FFE4600EEC056 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		237E0A7A2D2FFE4600EEC056 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		237E0A7C2D2FFE4600EEC056 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		237E0A7E2D2FFE4600EEC056 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		237E0A802D2FFE4600EEC056 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		237E0A842D2FFE4600EEC056 /* (null) in Frameworks */ = {isa = PBXBuildFile; };
+		237E0A872D300A4F00EEC056 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 237E0A862D300A4F00EEC056 /* User.swift */; };
+		237E0A892D300FBB00EEC056 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 237E0A882D300FBB00EEC056 /* AuthViewModel.swift */; };
+		237E0A8B2D30320700EEC056 /* MedicineRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 237E0A8A2D30320700EEC056 /* MedicineRepository.swift */; };
+		23BAC50D2D442059006BD481 /* SessionStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23BAC50C2D442059006BD481 /* SessionStoreTests.swift */; };
+		23BAC5112D442D49006BD481 /* MockAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23BAC5102D442D49006BD481 /* MockAuthService.swift */; };
+		23F5620C2D50E569001B1914 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23F5620B2D50E569001B1914 /* HistoryView.swift */; };
+		23FD055A2D43C2A20089DB5C /* AuthServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23FD05592D43C2A20089DB5C /* AuthServiceProtocol.swift */; };
+		23FD055D2D43C5A80089DB5C /* FirebaseAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23FD055C2D43C5A80089DB5C /* FirebaseAuthService.swift */; };
+		4F159B502D5BE0F300E461BE /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4F159B4F2D5BE0F300E461BE /* Launch Screen.storyboard */; };
+
+		4F3FF56E2D67AB3E003EB6D8 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4F3FF56C2D67AB1B003EB6D8 /* GoogleService-Info.plist */; };
+		4F3FF56F2D67AB43003EB6D8 /* pack-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4F159B4E2D5BE07B00E461BE /* pack-Info.plist */; };
+
+		4FD6DADE2D661571006E7FE5 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 4F90414E2D53666100BA4690 /* FirebaseAnalytics */; };
+		4FD6DADF2D661571006E7FE5 /* FirebaseAnalyticsSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 4F9041502D53666100BA4690 /* FirebaseAnalyticsSwift */; };
+		4FD6DAE02D661571006E7FE5 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 4F9041522D53666100BA4690 /* FirebaseAuth */; };
+		4FD6DAE12D661571006E7FE5 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 4F9041542D53666100BA4690 /* FirebaseDatabase */; };
+		4FD6DAE22D661571006E7FE5 /* FirebaseDatabaseSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 4F9041562D53666100BA4690 /* FirebaseDatabaseSwift */; };
+		4FD6DAE32D661571006E7FE5 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 4F9041582D53666100BA4690 /* FirebaseFirestore */; };
+		4FD6DAE42D661571006E7FE5 /* FirebaseFirestoreSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 4F90415A2D53666100BA4690 /* FirebaseFirestoreSwift */; };
+		4FD6DAE52D661571006E7FE5 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 4F90415C2D53666100BA4690 /* FirebaseStorage */; };
 		53E0D8972C06084700DE1134 /* MediStockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8962C06084700DE1134 /* MediStockApp.swift */; };
-		53E0D8992C06084700DE1134 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8982C06084700DE1134 /* ContentView.swift */; };
+		53E0D8992C06084700DE1134 /* AuthenticationManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8982C06084700DE1134 /* AuthenticationManagerView.swift */; };
 		53E0D89B2C06084900DE1134 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 53E0D89A2C06084900DE1134 /* Assets.xcassets */; };
 		53E0D89E2C06084900DE1134 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 53E0D89D2C06084900DE1134 /* Preview Assets.xcassets */; };
-		53E0D8A82C06084900DE1134 /* MediStockTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8A72C06084900DE1134 /* MediStockTests.swift */; };
-		53E0D8B22C06084900DE1134 /* MediStockUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8B12C06084900DE1134 /* MediStockUITests.swift */; };
-		53E0D8B42C06084900DE1134 /* MediStockUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8B32C06084900DE1134 /* MediStockUITestsLaunchTests.swift */; };
-		53E0D8C22C06092E00DE1134 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8C12C06092E00DE1134 /* FirebaseAnalytics */; };
-		53E0D8C42C06092E00DE1134 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8C32C06092E00DE1134 /* FirebaseAnalyticsOnDeviceConversion */; };
-		53E0D8C62C06092E00DE1134 /* FirebaseAnalyticsSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8C52C06092E00DE1134 /* FirebaseAnalyticsSwift */; };
-		53E0D8C82C06092E00DE1134 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8C72C06092E00DE1134 /* FirebaseAuth */; };
-		53E0D8CA2C06092E00DE1134 /* FirebaseAuthCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8C92C06092E00DE1134 /* FirebaseAuthCombine-Community */; };
-		53E0D8CC2C06092E00DE1134 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8CB2C06092E00DE1134 /* FirebaseCrashlytics */; };
-		53E0D8CE2C06092E00DE1134 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8CD2C06092E00DE1134 /* FirebaseDatabase */; };
-		53E0D8D02C06092E00DE1134 /* FirebaseDatabaseSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8CF2C06092E00DE1134 /* FirebaseDatabaseSwift */; };
-		53E0D8D22C06092E00DE1134 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8D12C06092E00DE1134 /* FirebaseFirestore */; };
-		53E0D8D42C06092E00DE1134 /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8D32C06092E00DE1134 /* FirebaseFirestoreCombine-Community */; };
-		53E0D8D62C06092E00DE1134 /* FirebaseFirestoreSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 53E0D8D52C06092E00DE1134 /* FirebaseFirestoreSwift */; };
 		53E0D8D82C06097900DE1134 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8D72C06097900DE1134 /* LoginView.swift */; };
 		53E0D8DA2C06098F00DE1134 /* MedicineListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8D92C06098F00DE1134 /* MedicineListView.swift */; };
 		53E0D8DC2C06099C00DE1134 /* Medicine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8DB2C06099C00DE1134 /* Medicine.swift */; };
 		53E0D8DE2C0609A800DE1134 /* MedicineStockViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8DD2C0609A800DE1134 /* MedicineStockViewModel.swift */; };
 		53E0D8E02C0609B900DE1134 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8DF2C0609B900DE1134 /* SessionStore.swift */; };
 		53E0D8E22C065FFE00DE1134 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8E12C065FFE00DE1134 /* AppDelegate.swift */; };
-		53E0D8E42C0660FD00DE1134 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 53E0D8E32C0660FD00DE1134 /* GoogleService-Info.plist */; };
 		53E0D8E62C066F4100DE1134 /* AisleListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8E52C066F4100DE1134 /* AisleListView.swift */; };
 		53E0D8E82C066F6500DE1134 /* MedicineDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8E72C066F6500DE1134 /* MedicineDetailView.swift */; };
 		53E0D8EA2C066F7A00DE1134 /* HistoryEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E0D8E92C066F7A00DE1134 /* HistoryEntry.swift */; };
@@ -40,40 +66,51 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		53E0D8A42C06084900DE1134 /* PBXContainerItemProxy */ = {
+		23FD056B2D440E490089DB5C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 53E0D88B2C06084700DE1134 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 53E0D8922C06084700DE1134;
-			remoteInfo = MediStock;
-		};
-		53E0D8AE2C06084900DE1134 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 53E0D88B2C06084700DE1134 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 53E0D8922C06084700DE1134;
-			remoteInfo = MediStock;
+			remoteInfo = pack;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		53E0D8932C06084700DE1134 /* MediStock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MediStock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2301D6762D4A3A570032B5DF /* MedicineServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineServiceProtocol.swift; sourceTree = "<group>"; };
+		2301D6782D4A3DE60032B5DF /* FirestoreServiceProtocol {.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FirestoreServiceProtocol {.swift"; sourceTree = "<group>"; };
+		2301D67A2D4A444B0032B5DF /* MedicineRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineRepositoryTests.swift; sourceTree = "<group>"; };
+		2301D67C2D4A44850032B5DF /* MockMedicineService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockMedicineService.swift; sourceTree = "<group>"; };
+		23026F2D2D4CD5DD00F017B0 /* MedicineProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineProtocol.swift; sourceTree = "<group>"; };
+		23026F2F2D4CDE7100F017B0 /* MedicineService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineService.swift; sourceTree = "<group>"; };
+		230B004C2D38201F0037E537 /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
+		230CD2022D4BBBCA009C3F05 /* ExtensionFirestore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionFirestore.swift; sourceTree = "<group>"; };
+		230CD2042D4BC144009C3F05 /* FirestoreQueryDocumentAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreQueryDocumentAdapter.swift; sourceTree = "<group>"; };
+		230CD2062D4BE4DA009C3F05 /* FirestoreQuerySnapshotAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreQuerySnapshotAdapter.swift; sourceTree = "<group>"; };
+		230CD2082D4C0E06009C3F05 /* FirestoreQueryAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreQueryAdapter.swift; sourceTree = "<group>"; };
+		237E0A862D300A4F00EEC056 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		237E0A882D300FBB00EEC056 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		237E0A8A2D30320700EEC056 /* MedicineRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineRepository.swift; sourceTree = "<group>"; };
+		23BAC50C2D442059006BD481 /* SessionStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStoreTests.swift; sourceTree = "<group>"; };
+		23BAC5102D442D49006BD481 /* MockAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthService.swift; sourceTree = "<group>"; };
+		23BAC5142D443117006BD481 /* pack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = pack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		23F5620B2D50E569001B1914 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		23FC3B052D4773D7005A2C34 /* MediStockTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MediStockTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		23FD05592D43C2A20089DB5C /* AuthServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthServiceProtocol.swift; sourceTree = "<group>"; };
+		23FD055C2D43C5A80089DB5C /* FirebaseAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseAuthService.swift; sourceTree = "<group>"; };
+		4F159B4E2D5BE07B00E461BE /* pack-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "pack-Info.plist"; sourceTree = "<group>"; };
+		4F159B4F2D5BE0F300E461BE /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
+		4F3FF56C2D67AB1B003EB6D8 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+
 		53E0D8962C06084700DE1134 /* MediStockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediStockApp.swift; sourceTree = "<group>"; };
-		53E0D8982C06084700DE1134 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		53E0D8982C06084700DE1134 /* AuthenticationManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationManagerView.swift; sourceTree = "<group>"; };
 		53E0D89A2C06084900DE1134 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		53E0D89D2C06084900DE1134 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		53E0D8A32C06084900DE1134 /* MediStockTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MediStockTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		53E0D8A72C06084900DE1134 /* MediStockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediStockTests.swift; sourceTree = "<group>"; };
-		53E0D8AD2C06084900DE1134 /* MediStockUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MediStockUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		53E0D8B12C06084900DE1134 /* MediStockUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediStockUITests.swift; sourceTree = "<group>"; };
-		53E0D8B32C06084900DE1134 /* MediStockUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediStockUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		53E0D8D72C06097900DE1134 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
 		53E0D8D92C06098F00DE1134 /* MedicineListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineListView.swift; sourceTree = "<group>"; };
 		53E0D8DB2C06099C00DE1134 /* Medicine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Medicine.swift; sourceTree = "<group>"; };
 		53E0D8DD2C0609A800DE1134 /* MedicineStockViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineStockViewModel.swift; sourceTree = "<group>"; };
 		53E0D8DF2C0609B900DE1134 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
 		53E0D8E12C065FFE00DE1134 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		53E0D8E32C0660FD00DE1134 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		53E0D8E52C066F4100DE1134 /* AisleListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AisleListView.swift; sourceTree = "<group>"; };
 		53E0D8E72C066F6500DE1134 /* MedicineDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineDetailView.swift; sourceTree = "<group>"; };
 		53E0D8E92C066F7A00DE1134 /* HistoryEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryEntry.swift; sourceTree = "<group>"; };
@@ -82,80 +119,202 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		23FD05642D440E480089DB5C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		53E0D8902C06084700DE1134 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				53E0D8D02C06092E00DE1134 /* FirebaseDatabaseSwift in Frameworks */,
-				53E0D8C62C06092E00DE1134 /* FirebaseAnalyticsSwift in Frameworks */,
-				53E0D8C22C06092E00DE1134 /* FirebaseAnalytics in Frameworks */,
-				53E0D8D42C06092E00DE1134 /* FirebaseFirestoreCombine-Community in Frameworks */,
-				53E0D8C42C06092E00DE1134 /* FirebaseAnalyticsOnDeviceConversion in Frameworks */,
-				53E0D8D62C06092E00DE1134 /* FirebaseFirestoreSwift in Frameworks */,
-				53E0D8CC2C06092E00DE1134 /* FirebaseCrashlytics in Frameworks */,
-				53E0D8D22C06092E00DE1134 /* FirebaseFirestore in Frameworks */,
-				53E0D8C82C06092E00DE1134 /* FirebaseAuth in Frameworks */,
-				53E0D8CE2C06092E00DE1134 /* FirebaseDatabase in Frameworks */,
-				53E0D8CA2C06092E00DE1134 /* FirebaseAuthCombine-Community in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		53E0D8A02C06084900DE1134 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		53E0D8AA2C06084900DE1134 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				4FD6DAE52D661571006E7FE5 /* FirebaseStorage in Frameworks */,
+				4FD6DAE42D661571006E7FE5 /* FirebaseFirestoreSwift in Frameworks */,
+				4FD6DAE32D661571006E7FE5 /* FirebaseFirestore in Frameworks */,
+				4FD6DAE22D661571006E7FE5 /* FirebaseDatabaseSwift in Frameworks */,
+				4FD6DAE12D661571006E7FE5 /* FirebaseDatabase in Frameworks */,
+				4FD6DAE02D661571006E7FE5 /* FirebaseAuth in Frameworks */,
+				4FD6DADF2D661571006E7FE5 /* FirebaseAnalyticsSwift in Frameworks */,
+				4FD6DADE2D661571006E7FE5 /* FirebaseAnalytics in Frameworks */,
+				237E0A7E2D2FFE4600EEC056 /* (null) in Frameworks */,
+				237E0A742D2FFE4500EEC056 /* (null) in Frameworks */,
+				237E0A702D2FFE4500EEC056 /* (null) in Frameworks */,
+				237E0A842D2FFE4600EEC056 /* (null) in Frameworks */,
+				237E0A7A2D2FFE4600EEC056 /* (null) in Frameworks */,
+				237E0A802D2FFE4600EEC056 /* (null) in Frameworks */,
+				237E0A762D2FFE4500EEC056 /* (null) in Frameworks */,
+				237E0A7C2D2FFE4600EEC056 /* (null) in Frameworks */,
+				237E0A782D2FFE4600EEC056 /* (null) in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		2301D6752D4A39100032B5DF /* Medicine */ = {
+			isa = PBXGroup;
+			children = (
+				237E0A8A2D30320700EEC056 /* MedicineRepository.swift */,
+				2301D6782D4A3DE60032B5DF /* FirestoreServiceProtocol {.swift */,
+				230CD2042D4BC144009C3F05 /* FirestoreQueryDocumentAdapter.swift */,
+				230CD2062D4BE4DA009C3F05 /* FirestoreQuerySnapshotAdapter.swift */,
+				230CD2082D4C0E06009C3F05 /* FirestoreQueryAdapter.swift */,
+				23026F2F2D4CDE7100F017B0 /* MedicineService.swift */,
+			);
+			path = Medicine;
+			sourceTree = "<group>";
+		};
+		230CD2012D4BBB59009C3F05 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				230CD2022D4BBBCA009C3F05 /* ExtensionFirestore.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		237E0A6E2D2FFE4500EEC056 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		237E0A852D3008C800EEC056 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				2301D6752D4A39100032B5DF /* Medicine */,
+				23FD055B2D43C5690089DB5C /* Auth */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		23A693A12D4821ED00B74332 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		23BAC50B2D442028006BD481 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				23BAC50C2D442059006BD481 /* SessionStoreTests.swift */,
+				2301D67A2D4A444B0032B5DF /* MedicineRepositoryTests.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		23F6C9962D2FBCF700CD0A42 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				230CD2012D4BBB59009C3F05 /* Extension */,
+				23FD05582D43C2650089DB5C /* Protocols */,
+				237E0A852D3008C800EEC056 /* Service */,
+				53E0D8E92C066F7A00DE1134 /* HistoryEntry.swift */,
+				53E0D8DB2C06099C00DE1134 /* Medicine.swift */,
+				237E0A862D300A4F00EEC056 /* User.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		23F6C9972D2FBD1300CD0A42 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				53E0D8DD2C0609A800DE1134 /* MedicineStockViewModel.swift */,
+				237E0A882D300FBB00EEC056 /* AuthViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		23F6C9982D2FBD3000CD0A42 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				53E0D8982C06084700DE1134 /* AuthenticationManagerView.swift */,
+				53E0D8ED2C06718100DE1134 /* AllMedicinesView.swift */,
+				53E0D8EB2C06717200DE1134 /* MainTabView.swift */,
+				53E0D8E72C066F6500DE1134 /* MedicineDetailView.swift */,
+				53E0D8E52C066F4100DE1134 /* AisleListView.swift */,
+				53E0D8D92C06098F00DE1134 /* MedicineListView.swift */,
+				53E0D8D72C06097900DE1134 /* LoginView.swift */,
+				230B004C2D38201F0037E537 /* Profile.swift */,
+				23F5620B2D50E569001B1914 /* HistoryView.swift */,
+				4F159B4F2D5BE0F300E461BE /* Launch Screen.storyboard */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		23FC3B0A2D47CBA0005A2C34 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		23FD05582D43C2650089DB5C /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				23FD05592D43C2A20089DB5C /* AuthServiceProtocol.swift */,
+				2301D6762D4A3A570032B5DF /* MedicineServiceProtocol.swift */,
+				23026F2D2D4CD5DD00F017B0 /* MedicineProtocol.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		23FD055B2D43C5690089DB5C /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				53E0D8DF2C0609B900DE1134 /* SessionStore.swift */,
+				23FD055C2D43C5A80089DB5C /* FirebaseAuthService.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		23FD05682D440E490089DB5C /* MediStockTests */ = {
+			isa = PBXGroup;
+			children = (
+				23A693A12D4821ED00B74332 /* ViewModel */,
+				23FC3B0A2D47CBA0005A2C34 /* Extension */,
+				23BAC50B2D442028006BD481 /* Model */,
+				23FD05702D440E6C0089DB5C /* Mocks */,
+			);
+			path = MediStockTests;
+			sourceTree = "<group>";
+		};
+		23FD05702D440E6C0089DB5C /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				23BAC5102D442D49006BD481 /* MockAuthService.swift */,
+				2301D67C2D4A44850032B5DF /* MockMedicineService.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
 		53E0D88A2C06084700DE1134 = {
 			isa = PBXGroup;
 			children = (
+
+				4F3FF56C2D67AB1B003EB6D8 /* GoogleService-Info.plist */,
+
+				4F159B4E2D5BE07B00E461BE /* pack-Info.plist */,
 				53E0D8952C06084700DE1134 /* MediStock */,
-				53E0D8A62C06084900DE1134 /* MediStockTests */,
-				53E0D8B02C06084900DE1134 /* MediStockUITests */,
-				53E0D8942C06084700DE1134 /* Products */,
+				23FD05682D440E490089DB5C /* MediStockTests */,
+				237E0A6E2D2FFE4500EEC056 /* Frameworks */,
+				23BAC5142D443117006BD481 /* pack.app */,
+				23FC3B052D4773D7005A2C34 /* MediStockTests.xctest */,
 			);
-			sourceTree = "<group>";
-		};
-		53E0D8942C06084700DE1134 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				53E0D8932C06084700DE1134 /* MediStock.app */,
-				53E0D8A32C06084900DE1134 /* MediStockTests.xctest */,
-				53E0D8AD2C06084900DE1134 /* MediStockUITests.xctest */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 		53E0D8952C06084700DE1134 /* MediStock */ = {
 			isa = PBXGroup;
 			children = (
-				53E0D8E32C0660FD00DE1134 /* GoogleService-Info.plist */,
+				23F6C9962D2FBCF700CD0A42 /* Model */,
+				23F6C9982D2FBD3000CD0A42 /* View */,
+				23F6C9972D2FBD1300CD0A42 /* ViewModel */,
 				53E0D8962C06084700DE1134 /* MediStockApp.swift */,
-				53E0D8982C06084700DE1134 /* ContentView.swift */,
-				53E0D89A2C06084900DE1134 /* Assets.xcassets */,
-				53E0D89C2C06084900DE1134 /* Preview Content */,
-				53E0D8D72C06097900DE1134 /* LoginView.swift */,
-				53E0D8D92C06098F00DE1134 /* MedicineListView.swift */,
-				53E0D8DB2C06099C00DE1134 /* Medicine.swift */,
-				53E0D8DD2C0609A800DE1134 /* MedicineStockViewModel.swift */,
-				53E0D8DF2C0609B900DE1134 /* SessionStore.swift */,
 				53E0D8E12C065FFE00DE1134 /* AppDelegate.swift */,
-				53E0D8E52C066F4100DE1134 /* AisleListView.swift */,
-				53E0D8E72C066F6500DE1134 /* MedicineDetailView.swift */,
-				53E0D8E92C066F7A00DE1134 /* HistoryEntry.swift */,
-				53E0D8EB2C06717200DE1134 /* MainTabView.swift */,
-				53E0D8ED2C06718100DE1134 /* AllMedicinesView.swift */,
+				53E0D89C2C06084900DE1134 /* Preview Content */,
 			);
 			path = MediStock;
 			sourceTree = "<group>";
@@ -163,34 +322,38 @@
 		53E0D89C2C06084900DE1134 /* Preview Content */ = {
 			isa = PBXGroup;
 			children = (
+				53E0D89A2C06084900DE1134 /* Assets.xcassets */,
 				53E0D89D2C06084900DE1134 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
-		53E0D8A62C06084900DE1134 /* MediStockTests */ = {
-			isa = PBXGroup;
-			children = (
-				53E0D8A72C06084900DE1134 /* MediStockTests.swift */,
-			);
-			path = MediStockTests;
-			sourceTree = "<group>";
-		};
-		53E0D8B02C06084900DE1134 /* MediStockUITests */ = {
-			isa = PBXGroup;
-			children = (
-				53E0D8B12C06084900DE1134 /* MediStockUITests.swift */,
-				53E0D8B32C06084900DE1134 /* MediStockUITestsLaunchTests.swift */,
-			);
-			path = MediStockUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		53E0D8922C06084700DE1134 /* MediStock */ = {
+		23FD05662D440E480089DB5C /* MediStockTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 53E0D8B72C06084900DE1134 /* Build configuration list for PBXNativeTarget "MediStock" */;
+			buildConfigurationList = 23FD056D2D440E490089DB5C /* Build configuration list for PBXNativeTarget "MediStockTests" */;
+			buildPhases = (
+				23FD05632D440E480089DB5C /* Sources */,
+				23FD05642D440E480089DB5C /* Frameworks */,
+				23FD05652D440E480089DB5C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				23FD056C2D440E490089DB5C /* PBXTargetDependency */,
+			);
+			name = MediStockTests;
+			packageProductDependencies = (
+			);
+			productName = MediStockTests;
+			productReference = 23FC3B052D4773D7005A2C34 /* MediStockTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		53E0D8922C06084700DE1134 /* pack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 53E0D8B72C06084900DE1134 /* Build configuration list for PBXNativeTarget "pack" */;
 			buildPhases = (
 				53E0D88F2C06084700DE1134 /* Sources */,
 				53E0D8902C06084700DE1134 /* Frameworks */,
@@ -200,59 +363,20 @@
 			);
 			dependencies = (
 			);
-			name = MediStock;
+			name = pack;
 			packageProductDependencies = (
-				53E0D8C12C06092E00DE1134 /* FirebaseAnalytics */,
-				53E0D8C32C06092E00DE1134 /* FirebaseAnalyticsOnDeviceConversion */,
-				53E0D8C52C06092E00DE1134 /* FirebaseAnalyticsSwift */,
-				53E0D8C72C06092E00DE1134 /* FirebaseAuth */,
-				53E0D8C92C06092E00DE1134 /* FirebaseAuthCombine-Community */,
-				53E0D8CB2C06092E00DE1134 /* FirebaseCrashlytics */,
-				53E0D8CD2C06092E00DE1134 /* FirebaseDatabase */,
-				53E0D8CF2C06092E00DE1134 /* FirebaseDatabaseSwift */,
-				53E0D8D12C06092E00DE1134 /* FirebaseFirestore */,
-				53E0D8D32C06092E00DE1134 /* FirebaseFirestoreCombine-Community */,
-				53E0D8D52C06092E00DE1134 /* FirebaseFirestoreSwift */,
+				4F90414E2D53666100BA4690 /* FirebaseAnalytics */,
+				4F9041502D53666100BA4690 /* FirebaseAnalyticsSwift */,
+				4F9041522D53666100BA4690 /* FirebaseAuth */,
+				4F9041542D53666100BA4690 /* FirebaseDatabase */,
+				4F9041562D53666100BA4690 /* FirebaseDatabaseSwift */,
+				4F9041582D53666100BA4690 /* FirebaseFirestore */,
+				4F90415A2D53666100BA4690 /* FirebaseFirestoreSwift */,
+				4F90415C2D53666100BA4690 /* FirebaseStorage */,
 			);
 			productName = MediStock;
-			productReference = 53E0D8932C06084700DE1134 /* MediStock.app */;
+			productReference = 23BAC5142D443117006BD481 /* pack.app */;
 			productType = "com.apple.product-type.application";
-		};
-		53E0D8A22C06084900DE1134 /* MediStockTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 53E0D8BA2C06084900DE1134 /* Build configuration list for PBXNativeTarget "MediStockTests" */;
-			buildPhases = (
-				53E0D89F2C06084900DE1134 /* Sources */,
-				53E0D8A02C06084900DE1134 /* Frameworks */,
-				53E0D8A12C06084900DE1134 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				53E0D8A52C06084900DE1134 /* PBXTargetDependency */,
-			);
-			name = MediStockTests;
-			productName = MediStockTests;
-			productReference = 53E0D8A32C06084900DE1134 /* MediStockTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		53E0D8AC2C06084900DE1134 /* MediStockUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 53E0D8BD2C06084900DE1134 /* Build configuration list for PBXNativeTarget "MediStockUITests" */;
-			buildPhases = (
-				53E0D8A92C06084900DE1134 /* Sources */,
-				53E0D8AA2C06084900DE1134 /* Frameworks */,
-				53E0D8AB2C06084900DE1134 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				53E0D8AF2C06084900DE1134 /* PBXTargetDependency */,
-			);
-			name = MediStockUITests;
-			productName = MediStockUITests;
-			productReference = 53E0D8AD2C06084900DE1134 /* MediStockUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -261,19 +385,15 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1540;
+				LastSwiftUpdateCheck = 1420;
 				LastUpgradeCheck = 1540;
 				TargetAttributes = {
+					23FD05662D440E480089DB5C = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 53E0D8922C06084700DE1134;
+					};
 					53E0D8922C06084700DE1134 = {
 						CreatedOnToolsVersion = 15.4;
-					};
-					53E0D8A22C06084900DE1134 = {
-						CreatedOnToolsVersion = 15.4;
-						TestTargetID = 53E0D8922C06084700DE1134;
-					};
-					53E0D8AC2C06084900DE1134 = {
-						CreatedOnToolsVersion = 15.4;
-						TestTargetID = 53E0D8922C06084700DE1134;
 					};
 				};
 			};
@@ -287,100 +407,140 @@
 			);
 			mainGroup = 53E0D88A2C06084700DE1134;
 			packageReferences = (
-				53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				4F90414D2D53664900BA4690 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 			);
-			productRefGroup = 53E0D8942C06084700DE1134 /* Products */;
+			productRefGroup = 53E0D88A2C06084700DE1134;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				53E0D8922C06084700DE1134 /* MediStock */,
-				53E0D8A22C06084900DE1134 /* MediStockTests */,
-				53E0D8AC2C06084900DE1134 /* MediStockUITests */,
+				53E0D8922C06084700DE1134 /* pack */,
+				23FD05662D440E480089DB5C /* MediStockTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		23FD05652D440E480089DB5C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		53E0D8912C06084700DE1134 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4F3FF56F2D67AB43003EB6D8 /* pack-Info.plist in Resources */,
+				4F3FF56E2D67AB3E003EB6D8 /* GoogleService-Info.plist in Resources */,
+
 				53E0D89E2C06084900DE1134 /* Preview Assets.xcassets in Resources */,
+				4F3FF5722D67ABA4003EB6D8 /* GoogleService-Info.plist in Resources */,
 				53E0D89B2C06084900DE1134 /* Assets.xcassets in Resources */,
-				53E0D8E42C0660FD00DE1134 /* GoogleService-Info.plist in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		53E0D8A12C06084900DE1134 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		53E0D8AB2C06084900DE1134 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				4F159B502D5BE0F300E461BE /* Launch Screen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		23FD05632D440E480089DB5C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2301D67B2D4A444C0032B5DF /* MedicineRepositoryTests.swift in Sources */,
+				2301D67D2D4A44850032B5DF /* MockMedicineService.swift in Sources */,
+				23BAC50D2D442059006BD481 /* SessionStoreTests.swift in Sources */,
+				23BAC5112D442D49006BD481 /* MockAuthService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		53E0D88F2C06084700DE1134 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				230B004D2D38201F0037E537 /* Profile.swift in Sources */,
+				23FD055D2D43C5A80089DB5C /* FirebaseAuthService.swift in Sources */,
 				53E0D8E22C065FFE00DE1134 /* AppDelegate.swift in Sources */,
+				237E0A8B2D30320700EEC056 /* MedicineRepository.swift in Sources */,
 				53E0D8D82C06097900DE1134 /* LoginView.swift in Sources */,
+				23026F302D4CDE7100F017B0 /* MedicineService.swift in Sources */,
+				230CD2092D4C0E06009C3F05 /* FirestoreQueryAdapter.swift in Sources */,
 				53E0D8EA2C066F7A00DE1134 /* HistoryEntry.swift in Sources */,
 				53E0D8E02C0609B900DE1134 /* SessionStore.swift in Sources */,
 				53E0D8DE2C0609A800DE1134 /* MedicineStockViewModel.swift in Sources */,
-				53E0D8992C06084700DE1134 /* ContentView.swift in Sources */,
+				23FD055A2D43C2A20089DB5C /* AuthServiceProtocol.swift in Sources */,
+				237E0A892D300FBB00EEC056 /* AuthViewModel.swift in Sources */,
+				53E0D8992C06084700DE1134 /* AuthenticationManagerView.swift in Sources */,
+				237E0A872D300A4F00EEC056 /* User.swift in Sources */,
+				230CD2052D4BC144009C3F05 /* FirestoreQueryDocumentAdapter.swift in Sources */,
 				53E0D8DC2C06099C00DE1134 /* Medicine.swift in Sources */,
+				23026F2E2D4CD5DD00F017B0 /* MedicineProtocol.swift in Sources */,
 				53E0D8DA2C06098F00DE1134 /* MedicineListView.swift in Sources */,
 				53E0D8E62C066F4100DE1134 /* AisleListView.swift in Sources */,
+				230CD2072D4BE4DA009C3F05 /* FirestoreQuerySnapshotAdapter.swift in Sources */,
+				2301D6792D4A3DE60032B5DF /* FirestoreServiceProtocol {.swift in Sources */,
+				23F5620C2D50E569001B1914 /* HistoryView.swift in Sources */,
 				53E0D8972C06084700DE1134 /* MediStockApp.swift in Sources */,
 				53E0D8E82C066F6500DE1134 /* MedicineDetailView.swift in Sources */,
+				2301D6772D4A3A570032B5DF /* MedicineServiceProtocol.swift in Sources */,
 				53E0D8EE2C06718100DE1134 /* AllMedicinesView.swift in Sources */,
 				53E0D8EC2C06717200DE1134 /* MainTabView.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		53E0D89F2C06084900DE1134 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				53E0D8A82C06084900DE1134 /* MediStockTests.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		53E0D8A92C06084900DE1134 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				53E0D8B42C06084900DE1134 /* MediStockUITestsLaunchTests.swift in Sources */,
-				53E0D8B22C06084900DE1134 /* MediStockUITests.swift in Sources */,
+				230CD2032D4BBBCA009C3F05 /* ExtensionFirestore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		53E0D8A52C06084900DE1134 /* PBXTargetDependency */ = {
+		23FD056C2D440E490089DB5C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 53E0D8922C06084700DE1134 /* MediStock */;
-			targetProxy = 53E0D8A42C06084900DE1134 /* PBXContainerItemProxy */;
-		};
-		53E0D8AF2C06084900DE1134 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 53E0D8922C06084700DE1134 /* MediStock */;
-			targetProxy = 53E0D8AE2C06084900DE1134 /* PBXContainerItemProxy */;
+			target = 53E0D8922C06084700DE1134 /* pack */;
+			targetProxy = 23FD056B2D440E490089DB5C /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		23FD056E2D440E490089DB5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 99UMC25BBL;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Eventorias.MediStockTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/pack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/pack";
+			};
+			name = Debug;
+		};
+		23FD056F2D440E490089DB5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 99UMC25BBL;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Eventorias.MediStockTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/pack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/pack";
+			};
+			name = Release;
+		};
 		53E0D8B52C06084900DE1134 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -433,7 +593,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -441,6 +601,7 @@
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
@@ -490,12 +651,13 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -505,24 +667,29 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"MediStock/Preview Content\"";
-				DEVELOPMENT_TEAM = XGPW6P5YG8;
+				DEVELOPMENT_TEAM = 99UMC25BBL;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "pack-Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = AppIcon;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.rebonnte.MediStock;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rebonnte.MediStockTeam;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -534,105 +701,47 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"MediStock/Preview Content\"";
-				DEVELOPMENT_TEAM = XGPW6P5YG8;
+				DEVELOPMENT_TEAM = 99UMC25BBL;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "pack-Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = AppIcon;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.rebonnte.MediStock;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rebonnte.MediStockTeam;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
-		53E0D8BB2C06084900DE1134 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.rebonnte.MediStockTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MediStock.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MediStock";
-			};
-			name = Debug;
-		};
-		53E0D8BC2C06084900DE1134 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.rebonnte.MediStockTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MediStock.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MediStock";
-			};
-			name = Release;
-		};
-		53E0D8BE2C06084900DE1134 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.rebonnte.MediStockUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = MediStock;
-			};
-			name = Debug;
-		};
-		53E0D8BF2C06084900DE1134 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.rebonnte.MediStockUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = MediStock;
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		23FD056D2D440E490089DB5C /* Build configuration list for PBXNativeTarget "MediStockTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23FD056E2D440E490089DB5C /* Debug */,
+				23FD056F2D440E490089DB5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		53E0D88E2C06084700DE1134 /* Build configuration list for PBXProject "MediStock" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -642,7 +751,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		53E0D8B72C06084900DE1134 /* Build configuration list for PBXNativeTarget "MediStock" */ = {
+		53E0D8B72C06084900DE1134 /* Build configuration list for PBXNativeTarget "pack" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				53E0D8B82C06084900DE1134 /* Debug */,
@@ -651,92 +760,59 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		53E0D8BA2C06084900DE1134 /* Build configuration list for PBXNativeTarget "MediStockTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				53E0D8BB2C06084900DE1134 /* Debug */,
-				53E0D8BC2C06084900DE1134 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		53E0D8BD2C06084900DE1134 /* Build configuration list for PBXNativeTarget "MediStockUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				53E0D8BE2C06084900DE1134 /* Debug */,
-				53E0D8BF2C06084900DE1134 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+		4F90414D2D53664900BA4690 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 10.26.0;
+				minimumVersion = 10.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		53E0D8C12C06092E00DE1134 /* FirebaseAnalytics */ = {
+		4F90414E2D53666100BA4690 /* FirebaseAnalytics */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = 4F90414D2D53664900BA4690 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseAnalytics;
 		};
-		53E0D8C32C06092E00DE1134 /* FirebaseAnalyticsOnDeviceConversion */ = {
+		4F9041502D53666100BA4690 /* FirebaseAnalyticsSwift */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseAnalyticsOnDeviceConversion;
-		};
-		53E0D8C52C06092E00DE1134 /* FirebaseAnalyticsSwift */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = 4F90414D2D53664900BA4690 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseAnalyticsSwift;
 		};
-		53E0D8C72C06092E00DE1134 /* FirebaseAuth */ = {
+		4F9041522D53666100BA4690 /* FirebaseAuth */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = 4F90414D2D53664900BA4690 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseAuth;
 		};
-		53E0D8C92C06092E00DE1134 /* FirebaseAuthCombine-Community */ = {
+		4F9041542D53666100BA4690 /* FirebaseDatabase */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = "FirebaseAuthCombine-Community";
-		};
-		53E0D8CB2C06092E00DE1134 /* FirebaseCrashlytics */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseCrashlytics;
-		};
-		53E0D8CD2C06092E00DE1134 /* FirebaseDatabase */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = 4F90414D2D53664900BA4690 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseDatabase;
 		};
-		53E0D8CF2C06092E00DE1134 /* FirebaseDatabaseSwift */ = {
+		4F9041562D53666100BA4690 /* FirebaseDatabaseSwift */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = 4F90414D2D53664900BA4690 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseDatabaseSwift;
 		};
-		53E0D8D12C06092E00DE1134 /* FirebaseFirestore */ = {
+		4F9041582D53666100BA4690 /* FirebaseFirestore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = 4F90414D2D53664900BA4690 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseFirestore;
 		};
-		53E0D8D32C06092E00DE1134 /* FirebaseFirestoreCombine-Community */ = {
+		4F90415A2D53666100BA4690 /* FirebaseFirestoreSwift */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = "FirebaseFirestoreCombine-Community";
-		};
-		53E0D8D52C06092E00DE1134 /* FirebaseFirestoreSwift */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 53E0D8C02C06092E00DE1134 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			package = 4F90414D2D53664900BA4690 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseFirestoreSwift;
+		};
+		4F90415C2D53666100BA4690 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4F90414D2D53664900BA4690 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
